@@ -1,0 +1,13 @@
+network:
+  layers: [1, 30, 30, 30, 1]
+
+training:
+  adam_lr: 1e-3
+  adam_iters: 5000
+  use_lbfgs: true
+
+problem:
+  N_f: 200
+  L: 2.5 # meters
+  T0: 100.0 # C
+  T1: 300.0 # C
